@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "prev_date": "2026-11-27",
+  "date": "2026-11-29",
+  "prev_date": "2026-11-28",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 182,
-          "new_count": 11,
-          "dropped_count": 11,
+          "score": 196,
+          "new_count": 13,
+          "dropped_count": 14,
           "read_count": 21,
           "active_days": 7
         }
@@ -25,8 +25,23 @@
           "category_count": 1
         },
         {
-          "name": "反派",
+          "name": "幼崽",
           "count": 5,
+          "category_count": 1
+        },
+        {
+          "name": "反派",
+          "count": 4,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
+          "count": 3,
+          "category_count": 1
+        },
+        {
+          "name": "异能",
+          "count": 3,
           "category_count": 1
         },
         {
@@ -40,11 +55,6 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 2,
-          "category_count": 1
-        },
-        {
           "name": "美食",
           "count": 2,
           "category_count": 1
@@ -52,21 +62,6 @@
         {
           "name": "远古",
           "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "幼崽",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "异能",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 1,
           "category_count": 1
         }
       ]
@@ -80,9 +75,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 399,
-          "new_count": 28,
-          "dropped_count": 28,
+          "score": 407,
+          "new_count": 29,
+          "dropped_count": 30,
           "read_count": 42,
           "active_days": 14
         }
@@ -94,13 +89,13 @@
           "category_count": 1
         },
         {
-          "name": "反派",
-          "count": 6,
+          "name": "幼崽",
+          "count": 8,
           "category_count": 1
         },
         {
-          "name": "幼崽",
-          "count": 4,
+          "name": "反派",
+          "count": 5,
           "category_count": 1
         },
         {
@@ -114,12 +109,17 @@
           "category_count": 1
         },
         {
-          "name": "团宠",
-          "count": 2,
+          "name": "种田",
+          "count": 3,
           "category_count": 1
         },
         {
-          "name": "种田",
+          "name": "异能",
+          "count": 3,
+          "category_count": 1
+        },
+        {
+          "name": "团宠",
           "count": 2,
           "category_count": 1
         },
@@ -131,16 +131,6 @@
         {
           "name": "远古",
           "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "异能",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 1,
           "category_count": 1
         }
       ]
@@ -154,9 +144,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 845,
-          "new_count": 59,
-          "dropped_count": 59,
+          "score": 853,
+          "new_count": 60,
+          "dropped_count": 61,
           "read_count": 90,
           "active_days": 30
         }
@@ -169,11 +159,16 @@
         },
         {
           "name": "反派",
-          "count": 13,
+          "count": 12,
           "category_count": 1
         },
         {
           "name": "穿书",
+          "count": 8,
+          "category_count": 1
+        },
+        {
+          "name": "幼崽",
           "count": 8,
           "category_count": 1
         },
@@ -188,17 +183,17 @@
           "category_count": 1
         },
         {
-          "name": "幼崽",
-          "count": 4,
+          "name": "种田",
+          "count": 3,
+          "category_count": 1
+        },
+        {
+          "name": "异能",
+          "count": 3,
           "category_count": 1
         },
         {
           "name": "团宠",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
           "count": 2,
           "category_count": 1
         },
@@ -210,16 +205,6 @@
         {
           "name": "远古",
           "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "异能",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 1,
           "category_count": 1
         }
       ]
@@ -233,17 +218,17 @@
       "hot_types": [
         {
           "name": "",
-          "score": 4764,
-          "new_count": 331,
-          "dropped_count": 331,
-          "read_count": 510,
-          "active_days": 171
+          "score": 4801,
+          "new_count": 334,
+          "dropped_count": 335,
+          "read_count": 513,
+          "active_days": 172
         }
       ],
       "hot_themes": [
         {
           "name": "反派",
-          "count": 53,
+          "count": 52,
           "category_count": 1
         },
         {
@@ -267,17 +252,17 @@
           "category_count": 1
         },
         {
+          "name": "幼崽",
+          "count": 8,
+          "category_count": 1
+        },
+        {
           "name": "修仙",
-          "count": 9,
+          "count": 8,
           "category_count": 1
         },
         {
           "name": "空间",
-          "count": 4,
-          "category_count": 1
-        },
-        {
-          "name": "幼崽",
           "count": 4,
           "category_count": 1
         },
@@ -292,22 +277,22 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 3,
+          "category_count": 1
+        },
+        {
+          "name": "异能",
+          "count": 3,
+          "category_count": 1
+        },
+        {
           "name": "团宠",
           "count": 2,
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 2,
-          "category_count": 1
-        },
-        {
           "name": "美食",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "远古",
           "count": 2,
           "category_count": 1
         }
