@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "prev_date": "2026-11-30",
+  "date": "2026-12-02",
+  "prev_date": "2026-12-01",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -21,7 +21,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 20,
+          "count": 19,
           "category_count": 1
         },
         {
@@ -45,12 +45,7 @@
           "category_count": 1
         },
         {
-          "name": "美食",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "异能",
+          "name": "种田",
           "count": 2,
           "category_count": 1
         },
@@ -60,12 +55,17 @@
           "category_count": 1
         },
         {
-          "name": "远古",
-          "count": 2,
+          "name": "美食",
+          "count": 1,
           "category_count": 1
         },
         {
-          "name": "种田",
+          "name": "异能",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "远古",
           "count": 1,
           "category_count": 1
         }
@@ -90,7 +90,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 20,
+          "count": 19,
           "category_count": 1
         },
         {
@@ -100,12 +100,12 @@
         },
         {
           "name": "反派",
-          "count": 4,
+          "count": 3,
           "category_count": 1
         },
         {
           "name": "重生",
-          "count": 3,
+          "count": 2,
           "category_count": 1
         },
         {
@@ -119,12 +119,7 @@
           "category_count": 1
         },
         {
-          "name": "美食",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "异能",
+          "name": "种田",
           "count": 2,
           "category_count": 1
         },
@@ -134,12 +129,17 @@
           "category_count": 1
         },
         {
-          "name": "远古",
-          "count": 2,
+          "name": "美食",
+          "count": 1,
           "category_count": 1
         },
         {
-          "name": "种田",
+          "name": "异能",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "远古",
           "count": 1,
           "category_count": 1
         }
@@ -164,7 +164,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 20,
+          "count": 19,
           "category_count": 1
         },
         {
@@ -198,12 +198,7 @@
           "category_count": 1
         },
         {
-          "name": "美食",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "异能",
+          "name": "种田",
           "count": 2,
           "category_count": 1
         },
@@ -213,12 +208,17 @@
           "category_count": 1
         },
         {
-          "name": "远古",
-          "count": 2,
+          "name": "美食",
+          "count": 1,
           "category_count": 1
         },
         {
-          "name": "种田",
+          "name": "异能",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "远古",
           "count": 1,
           "category_count": 1
         }
@@ -233,11 +233,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 4870,
-          "new_count": 341,
-          "dropped_count": 341,
-          "read_count": 519,
-          "active_days": 174
+          "score": 4898,
+          "new_count": 343,
+          "dropped_count": 343,
+          "read_count": 522,
+          "active_days": 175
         }
       ],
       "hot_themes": [
@@ -248,7 +248,7 @@
         },
         {
           "name": "系统",
-          "count": 36,
+          "count": 35,
           "category_count": 1
         },
         {
@@ -297,18 +297,18 @@
           "category_count": 1
         },
         {
-          "name": "美食",
+          "name": "种田",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "美食",
+          "count": 1,
           "category_count": 1
         },
         {
           "name": "异能",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "远古",
-          "count": 2,
+          "count": 1,
           "category_count": 1
         }
       ]
