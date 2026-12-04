@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "prev_date": "2026-12-01",
+  "date": "2026-12-04",
+  "prev_date": "2026-12-02",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -21,7 +21,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 19,
+          "count": 20,
           "category_count": 1
         },
         {
@@ -30,17 +30,12 @@
           "category_count": 1
         },
         {
-          "name": "反派",
-          "count": 3,
-          "category_count": 1
-        },
-        {
-          "name": "重生",
+          "name": "团宠",
           "count": 2,
           "category_count": 1
         },
         {
-          "name": "团宠",
+          "name": "反派",
           "count": 2,
           "category_count": 1
         },
@@ -52,6 +47,11 @@
         {
           "name": "修仙",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "重生",
+          "count": 1,
           "category_count": 1
         },
         {
@@ -90,22 +90,12 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 19,
+          "count": 20,
           "category_count": 1
         },
         {
           "name": "幼崽",
           "count": 5,
-          "category_count": 1
-        },
-        {
-          "name": "反派",
-          "count": 3,
-          "category_count": 1
-        },
-        {
-          "name": "重生",
-          "count": 2,
           "category_count": 1
         },
         {
@@ -119,6 +109,11 @@
           "category_count": 1
         },
         {
+          "name": "反派",
+          "count": 2,
+          "category_count": 1
+        },
+        {
           "name": "种田",
           "count": 2,
           "category_count": 1
@@ -126,6 +121,11 @@
         {
           "name": "修仙",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "重生",
+          "count": 1,
           "category_count": 1
         },
         {
@@ -154,9 +154,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 847,
-          "new_count": 60,
-          "dropped_count": 60,
+          "score": 841,
+          "new_count": 59,
+          "dropped_count": 59,
           "read_count": 90,
           "active_days": 30
         }
@@ -164,7 +164,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 19,
+          "count": 20,
           "category_count": 1
         },
         {
@@ -174,7 +174,7 @@
         },
         {
           "name": "反派",
-          "count": 8,
+          "count": 7,
           "category_count": 1
         },
         {
@@ -183,13 +183,8 @@
           "category_count": 1
         },
         {
-          "name": "天灾",
-          "count": 4,
-          "category_count": 1
-        },
-        {
           "name": "重生",
-          "count": 3,
+          "count": 2,
           "category_count": 1
         },
         {
@@ -209,6 +204,11 @@
         },
         {
           "name": "美食",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         },
@@ -233,22 +233,22 @@
       "hot_types": [
         {
           "name": "",
-          "score": 4898,
-          "new_count": 343,
-          "dropped_count": 343,
-          "read_count": 522,
-          "active_days": 175
+          "score": 4921,
+          "new_count": 344,
+          "dropped_count": 344,
+          "read_count": 525,
+          "active_days": 176
         }
       ],
       "hot_themes": [
         {
           "name": "反派",
-          "count": 51,
+          "count": 50,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 35,
+          "count": 36,
           "category_count": 1
         },
         {
@@ -263,7 +263,7 @@
         },
         {
           "name": "重生",
-          "count": 18,
+          "count": 17,
           "category_count": 1
         },
         {
