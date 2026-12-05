@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "prev_date": "2026-12-02",
+  "date": "2026-12-05",
+  "prev_date": "2026-12-04",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 220,
-          "new_count": 18,
-          "dropped_count": 18,
+          "score": 210,
+          "new_count": 16,
+          "dropped_count": 17,
           "read_count": 21,
           "active_days": 7
         }
@@ -21,12 +21,17 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 20,
+          "count": 19,
           "category_count": 1
         },
         {
           "name": "幼崽",
           "count": 5,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
+          "count": 4,
           "category_count": 1
         },
         {
@@ -36,11 +41,6 @@
         },
         {
           "name": "反派",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
           "count": 2,
           "category_count": 1
         },
@@ -80,9 +80,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 425,
-          "new_count": 33,
-          "dropped_count": 33,
+          "score": 403,
+          "new_count": 29,
+          "dropped_count": 30,
           "read_count": 42,
           "active_days": 14
         }
@@ -90,7 +90,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 20,
+          "count": 19,
           "category_count": 1
         },
         {
@@ -99,8 +99,8 @@
           "category_count": 1
         },
         {
-          "name": "穿书",
-          "count": 2,
+          "name": "种田",
+          "count": 4,
           "category_count": 1
         },
         {
@@ -114,17 +114,17 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 2,
-          "category_count": 1
-        },
-        {
           "name": "修仙",
           "count": 2,
           "category_count": 1
         },
         {
           "name": "重生",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "穿书",
           "count": 1,
           "category_count": 1
         },
@@ -154,9 +154,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 841,
+          "score": 843,
           "new_count": 59,
-          "dropped_count": 59,
+          "dropped_count": 60,
           "read_count": 90,
           "active_days": 30
         }
@@ -164,7 +164,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 20,
+          "count": 19,
           "category_count": 1
         },
         {
@@ -183,6 +183,11 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 4,
+          "category_count": 1
+        },
+        {
           "name": "重生",
           "count": 2,
           "category_count": 1
@@ -193,22 +198,12 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 2,
-          "category_count": 1
-        },
-        {
           "name": "修仙",
           "count": 2,
           "category_count": 1
         },
         {
           "name": "美食",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "天灾",
           "count": 1,
           "category_count": 1
         },
@@ -233,11 +228,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 4921,
-          "new_count": 344,
-          "dropped_count": 344,
-          "read_count": 525,
-          "active_days": 176
+          "score": 4946,
+          "new_count": 345,
+          "dropped_count": 346,
+          "read_count": 528,
+          "active_days": 177
         }
       ],
       "hot_themes": [
@@ -248,7 +243,7 @@
         },
         {
           "name": "系统",
-          "count": 36,
+          "count": 35,
           "category_count": 1
         },
         {
@@ -282,6 +277,11 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 4,
+          "category_count": 1
+        },
+        {
           "name": "强制爱",
           "count": 4,
           "category_count": 1
@@ -293,11 +293,6 @@
         },
         {
           "name": "团宠",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
           "count": 2,
           "category_count": 1
         },
