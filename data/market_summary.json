@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "prev_date": "2026-12-04",
+  "date": "2026-12-06",
+  "prev_date": "2026-12-05",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 210,
-          "new_count": 16,
-          "dropped_count": 17,
+          "score": 222,
+          "new_count": 18,
+          "dropped_count": 19,
           "read_count": 21,
           "active_days": 7
         }
@@ -21,12 +21,12 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 19,
+          "count": 24,
           "category_count": 1
         },
         {
           "name": "幼崽",
-          "count": 5,
+          "count": 4,
           "category_count": 1
         },
         {
@@ -51,6 +51,11 @@
         },
         {
           "name": "重生",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "炮灰",
           "count": 1,
           "category_count": 1
         },
@@ -90,7 +95,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 19,
+          "count": 24,
           "category_count": 1
         },
         {
@@ -124,7 +129,7 @@
           "category_count": 1
         },
         {
-          "name": "穿书",
+          "name": "炮灰",
           "count": 1,
           "category_count": 1
         },
@@ -154,9 +159,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 843,
-          "new_count": 59,
-          "dropped_count": 60,
+          "score": 855,
+          "new_count": 61,
+          "dropped_count": 62,
           "read_count": 90,
           "active_days": 30
         }
@@ -164,7 +169,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 19,
+          "count": 24,
           "category_count": 1
         },
         {
@@ -203,6 +208,11 @@
           "category_count": 1
         },
         {
+          "name": "炮灰",
+          "count": 1,
+          "category_count": 1
+        },
+        {
           "name": "美食",
           "count": 1,
           "category_count": 1
@@ -228,11 +238,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 4946,
-          "new_count": 345,
-          "dropped_count": 346,
-          "read_count": 528,
-          "active_days": 177
+          "score": 4986,
+          "new_count": 349,
+          "dropped_count": 350,
+          "read_count": 531,
+          "active_days": 178
         }
       ],
       "hot_themes": [
@@ -243,7 +253,7 @@
         },
         {
           "name": "系统",
-          "count": 35,
+          "count": 40,
           "category_count": 1
         },
         {
@@ -297,12 +307,12 @@
           "category_count": 1
         },
         {
-          "name": "美食",
+          "name": "炮灰",
           "count": 1,
           "category_count": 1
         },
         {
-          "name": "异能",
+          "name": "美食",
           "count": 1,
           "category_count": 1
         }
