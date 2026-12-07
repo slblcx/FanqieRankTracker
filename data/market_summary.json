@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "prev_date": "2026-12-05",
+  "date": "2026-12-07",
+  "prev_date": "2026-12-06",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 222,
+          "score": 216,
           "new_count": 18,
-          "dropped_count": 19,
+          "dropped_count": 17,
           "read_count": 21,
           "active_days": 7
         }
@@ -21,12 +21,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 24,
-          "category_count": 1
-        },
-        {
-          "name": "幼崽",
-          "count": 4,
+          "count": 22,
           "category_count": 1
         },
         {
@@ -51,6 +46,11 @@
         },
         {
           "name": "重生",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "幼崽",
           "count": 1,
           "category_count": 1
         },
@@ -85,9 +85,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 403,
-          "new_count": 29,
-          "dropped_count": 30,
+          "score": 411,
+          "new_count": 31,
+          "dropped_count": 31,
           "read_count": 42,
           "active_days": 14
         }
@@ -95,7 +95,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 24,
+          "count": 22,
           "category_count": 1
         },
         {
@@ -159,8 +159,8 @@
       "hot_types": [
         {
           "name": "",
-          "score": 855,
-          "new_count": 61,
+          "score": 857,
+          "new_count": 62,
           "dropped_count": 62,
           "read_count": 90,
           "active_days": 30
@@ -169,7 +169,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 24,
+          "count": 22,
           "category_count": 1
         },
         {
@@ -178,12 +178,12 @@
           "category_count": 1
         },
         {
-          "name": "反派",
-          "count": 7,
+          "name": "穿书",
+          "count": 4,
           "category_count": 1
         },
         {
-          "name": "穿书",
+          "name": "反派",
           "count": 4,
           "category_count": 1
         },
@@ -238,11 +238,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 4986,
-          "new_count": 349,
-          "dropped_count": 350,
-          "read_count": 531,
-          "active_days": 178
+          "score": 5016,
+          "new_count": 352,
+          "dropped_count": 352,
+          "read_count": 534,
+          "active_days": 179
         }
       ],
       "hot_themes": [
@@ -253,7 +253,7 @@
         },
         {
           "name": "系统",
-          "count": 40,
+          "count": 38,
           "category_count": 1
         },
         {
