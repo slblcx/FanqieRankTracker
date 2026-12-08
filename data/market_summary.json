@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "prev_date": "2026-12-06",
+  "date": "2026-12-08",
+  "prev_date": "2026-12-07",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 216,
-          "new_count": 18,
-          "dropped_count": 17,
+          "score": 206,
+          "new_count": 15,
+          "dropped_count": 16,
           "read_count": 21,
           "active_days": 7
         }
@@ -22,11 +22,6 @@
         {
           "name": "系统",
           "count": 22,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
-          "count": 4,
           "category_count": 1
         },
         {
@@ -50,17 +45,22 @@
           "category_count": 1
         },
         {
-          "name": "幼崽",
-          "count": 1,
-          "category_count": 1
-        },
-        {
           "name": "炮灰",
           "count": 1,
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 1,
+          "category_count": 1
+        },
+        {
           "name": "美食",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         },
@@ -85,9 +85,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 411,
-          "new_count": 31,
-          "dropped_count": 31,
+          "score": 419,
+          "new_count": 32,
+          "dropped_count": 33,
           "read_count": 42,
           "active_days": 14
         }
@@ -101,11 +101,6 @@
         {
           "name": "幼崽",
           "count": 5,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
-          "count": 4,
           "category_count": 1
         },
         {
@@ -134,7 +129,17 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 1,
+          "category_count": 1
+        },
+        {
           "name": "美食",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         },
@@ -159,9 +164,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 857,
-          "new_count": 62,
-          "dropped_count": 62,
+          "score": 865,
+          "new_count": 63,
+          "dropped_count": 64,
           "read_count": 90,
           "active_days": 30
         }
@@ -184,12 +189,7 @@
         },
         {
           "name": "反派",
-          "count": 4,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
-          "count": 4,
+          "count": 3,
           "category_count": 1
         },
         {
@@ -213,7 +213,17 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 1,
+          "category_count": 1
+        },
+        {
           "name": "美食",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         },
@@ -238,11 +248,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5016,
-          "new_count": 352,
-          "dropped_count": 352,
-          "read_count": 534,
-          "active_days": 179
+          "score": 5047,
+          "new_count": 354,
+          "dropped_count": 355,
+          "read_count": 537,
+          "active_days": 180
         }
       ],
       "hot_themes": [
@@ -263,7 +273,7 @@
         },
         {
           "name": "天灾",
-          "count": 21,
+          "count": 22,
           "category_count": 1
         },
         {
@@ -287,11 +297,6 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 4,
-          "category_count": 1
-        },
-        {
           "name": "强制爱",
           "count": 4,
           "category_count": 1
@@ -308,6 +313,11 @@
         },
         {
           "name": "炮灰",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
           "count": 1,
           "category_count": 1
         },
