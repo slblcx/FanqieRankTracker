@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "prev_date": "2026-12-07",
+  "date": "2026-12-09",
+  "prev_date": "2026-12-08",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 206,
+          "score": 204,
           "new_count": 15,
-          "dropped_count": 16,
+          "dropped_count": 15,
           "read_count": 21,
           "active_days": 7
         }
@@ -21,7 +21,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 22,
+          "count": 18,
           "category_count": 1
         },
         {
@@ -31,6 +31,11 @@
         },
         {
           "name": "反派",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
           "count": 2,
           "category_count": 1
         },
@@ -46,11 +51,6 @@
         },
         {
           "name": "炮灰",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
           "count": 1,
           "category_count": 1
         },
@@ -85,8 +85,8 @@
       "hot_types": [
         {
           "name": "",
-          "score": 419,
-          "new_count": 32,
+          "score": 423,
+          "new_count": 33,
           "dropped_count": 33,
           "read_count": 42,
           "active_days": 14
@@ -95,7 +95,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 22,
+          "count": 21,
           "category_count": 1
         },
         {
@@ -114,6 +114,11 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 2,
+          "category_count": 1
+        },
+        {
           "name": "修仙",
           "count": 2,
           "category_count": 1
@@ -125,11 +130,6 @@
         },
         {
           "name": "炮灰",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
           "count": 1,
           "category_count": 1
         },
@@ -164,9 +164,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 865,
+          "score": 863,
           "new_count": 63,
-          "dropped_count": 64,
+          "dropped_count": 63,
           "read_count": 90,
           "active_days": 30
         }
@@ -174,7 +174,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 22,
+          "count": 21,
           "category_count": 1
         },
         {
@@ -203,17 +203,17 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 2,
+          "category_count": 1
+        },
+        {
           "name": "修仙",
           "count": 2,
           "category_count": 1
         },
         {
           "name": "炮灰",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
           "count": 1,
           "category_count": 1
         },
@@ -248,11 +248,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5047,
-          "new_count": 354,
-          "dropped_count": 355,
-          "read_count": 537,
-          "active_days": 180
+          "score": 5074,
+          "new_count": 356,
+          "dropped_count": 356,
+          "read_count": 540,
+          "active_days": 181
         }
       ],
       "hot_themes": [
@@ -263,7 +263,7 @@
         },
         {
           "name": "系统",
-          "count": 38,
+          "count": 37,
           "category_count": 1
         },
         {
@@ -312,12 +312,12 @@
           "category_count": 1
         },
         {
-          "name": "炮灰",
-          "count": 1,
+          "name": "种田",
+          "count": 2,
           "category_count": 1
         },
         {
-          "name": "种田",
+          "name": "炮灰",
           "count": 1,
           "category_count": 1
         },
