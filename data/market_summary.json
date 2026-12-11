@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "prev_date": "2026-12-09",
+  "date": "2026-12-11",
+  "prev_date": "2026-12-10",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 210,
-          "new_count": 16,
-          "dropped_count": 16,
+          "score": 216,
+          "new_count": 17,
+          "dropped_count": 17,
           "read_count": 21,
           "active_days": 7
         }
@@ -21,22 +21,12 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 16,
+          "count": 14,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 4,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "重生",
-          "count": 1,
+          "count": 5,
           "category_count": 1
         },
         {
@@ -70,9 +60,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 429,
-          "new_count": 34,
-          "dropped_count": 34,
+          "score": 435,
+          "new_count": 35,
+          "dropped_count": 35,
           "read_count": 42,
           "active_days": 14
         }
@@ -80,7 +70,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 19,
+          "count": 17,
           "category_count": 1
         },
         {
@@ -90,17 +80,7 @@
         },
         {
           "name": "种田",
-          "count": 4,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "重生",
-          "count": 1,
+          "count": 5,
           "category_count": 1
         },
         {
@@ -134,9 +114,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 873,
-          "new_count": 64,
-          "dropped_count": 64,
+          "score": 879,
+          "new_count": 65,
+          "dropped_count": 65,
           "read_count": 90,
           "active_days": 30
         }
@@ -144,7 +124,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 19,
+          "count": 17,
           "category_count": 1
         },
         {
@@ -153,23 +133,18 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 5,
+          "category_count": 1
+        },
+        {
           "name": "穿书",
           "count": 4,
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 4,
-          "category_count": 1
-        },
-        {
           "name": "重生",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 2,
+          "count": 1,
           "category_count": 1
         },
         {
@@ -208,11 +183,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5108,
-          "new_count": 359,
-          "dropped_count": 359,
-          "read_count": 543,
-          "active_days": 182
+          "score": 5136,
+          "new_count": 361,
+          "dropped_count": 361,
+          "read_count": 546,
+          "active_days": 183
         }
       ],
       "hot_themes": [
@@ -223,7 +198,7 @@
         },
         {
           "name": "系统",
-          "count": 35,
+          "count": 33,
           "category_count": 1
         },
         {
@@ -238,12 +213,7 @@
         },
         {
           "name": "重生",
-          "count": 17,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 10,
+          "count": 16,
           "category_count": 1
         },
         {
@@ -252,12 +222,17 @@
           "category_count": 1
         },
         {
-          "name": "空间",
-          "count": 4,
+          "name": "修仙",
+          "count": 8,
           "category_count": 1
         },
         {
           "name": "种田",
+          "count": 5,
+          "category_count": 1
+        },
+        {
+          "name": "空间",
           "count": 4,
           "category_count": 1
         },
