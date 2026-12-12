@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "prev_date": "2026-12-10",
+  "date": "2026-12-12",
+  "prev_date": "2026-12-11",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 216,
-          "new_count": 17,
-          "dropped_count": 17,
+          "score": 228,
+          "new_count": 19,
+          "dropped_count": 19,
           "read_count": 21,
           "active_days": 7
         }
@@ -21,17 +21,12 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 14,
+          "count": 12,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 5,
-          "category_count": 1
-        },
-        {
-          "name": "炮灰",
-          "count": 1,
+          "count": 4,
           "category_count": 1
         },
         {
@@ -60,9 +55,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 435,
+          "score": 437,
           "new_count": 35,
-          "dropped_count": 35,
+          "dropped_count": 36,
           "read_count": 42,
           "active_days": 14
         }
@@ -70,7 +65,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 17,
+          "count": 16,
           "category_count": 1
         },
         {
@@ -80,12 +75,7 @@
         },
         {
           "name": "种田",
-          "count": 5,
-          "category_count": 1
-        },
-        {
-          "name": "炮灰",
-          "count": 1,
+          "count": 4,
           "category_count": 1
         },
         {
@@ -114,9 +104,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 879,
-          "new_count": 65,
-          "dropped_count": 65,
+          "score": 893,
+          "new_count": 67,
+          "dropped_count": 68,
           "read_count": 90,
           "active_days": 30
         }
@@ -124,7 +114,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 17,
+          "count": 16,
           "category_count": 1
         },
         {
@@ -133,22 +123,17 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 5,
-          "category_count": 1
-        },
-        {
           "name": "穿书",
           "count": 4,
           "category_count": 1
         },
         {
-          "name": "重生",
-          "count": 1,
+          "name": "种田",
+          "count": 4,
           "category_count": 1
         },
         {
-          "name": "炮灰",
+          "name": "重生",
           "count": 1,
           "category_count": 1
         },
@@ -183,11 +168,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5136,
-          "new_count": 361,
-          "dropped_count": 361,
-          "read_count": 546,
-          "active_days": 183
+          "score": 5173,
+          "new_count": 364,
+          "dropped_count": 365,
+          "read_count": 549,
+          "active_days": 184
         }
       ],
       "hot_themes": [
@@ -198,7 +183,7 @@
         },
         {
           "name": "系统",
-          "count": 33,
+          "count": 32,
           "category_count": 1
         },
         {
@@ -227,12 +212,12 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 5,
+          "name": "空间",
+          "count": 4,
           "category_count": 1
         },
         {
-          "name": "空间",
+          "name": "种田",
           "count": 4,
           "category_count": 1
         },
@@ -244,11 +229,6 @@
         {
           "name": "直播",
           "count": 4,
-          "category_count": 1
-        },
-        {
-          "name": "炮灰",
-          "count": 1,
           "category_count": 1
         },
         {
