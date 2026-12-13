@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "prev_date": "2026-12-11",
+  "date": "2026-12-13",
+  "prev_date": "2026-12-12",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 228,
-          "new_count": 19,
-          "dropped_count": 19,
+          "score": 218,
+          "new_count": 18,
+          "dropped_count": 17,
           "read_count": 21,
           "active_days": 7
         }
@@ -21,7 +21,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 12,
+          "count": 8,
           "category_count": 1
         },
         {
@@ -30,12 +30,12 @@
           "category_count": 1
         },
         {
-          "name": "天灾",
+          "name": "美食",
           "count": 1,
           "category_count": 1
         },
         {
-          "name": "异能",
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         },
@@ -55,8 +55,8 @@
       "hot_types": [
         {
           "name": "",
-          "score": 437,
-          "new_count": 35,
+          "score": 439,
+          "new_count": 36,
           "dropped_count": 36,
           "read_count": 42,
           "active_days": 14
@@ -65,12 +65,12 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 16,
+          "count": 15,
           "category_count": 1
         },
         {
           "name": "幼崽",
-          "count": 5,
+          "count": 4,
           "category_count": 1
         },
         {
@@ -79,12 +79,12 @@
           "category_count": 1
         },
         {
-          "name": "天灾",
+          "name": "美食",
           "count": 1,
           "category_count": 1
         },
         {
-          "name": "异能",
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         },
@@ -104,8 +104,8 @@
       "hot_types": [
         {
           "name": "",
-          "score": 893,
-          "new_count": 67,
+          "score": 895,
+          "new_count": 68,
           "dropped_count": 68,
           "read_count": 90,
           "active_days": 30
@@ -114,7 +114,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 16,
+          "count": 15,
           "category_count": 1
         },
         {
@@ -143,12 +143,12 @@
           "category_count": 1
         },
         {
-          "name": "天灾",
+          "name": "美食",
           "count": 1,
           "category_count": 1
         },
         {
-          "name": "异能",
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         },
@@ -168,11 +168,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5173,
-          "new_count": 364,
-          "dropped_count": 365,
-          "read_count": 549,
-          "active_days": 184
+          "score": 5204,
+          "new_count": 367,
+          "dropped_count": 367,
+          "read_count": 552,
+          "active_days": 185
         }
       ],
       "hot_themes": [
@@ -183,7 +183,7 @@
         },
         {
           "name": "系统",
-          "count": 32,
+          "count": 31,
           "category_count": 1
         },
         {
@@ -232,7 +232,7 @@
           "category_count": 1
         },
         {
-          "name": "异能",
+          "name": "美食",
           "count": 1,
           "category_count": 1
         },
