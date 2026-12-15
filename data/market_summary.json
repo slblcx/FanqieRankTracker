@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "prev_date": "2026-12-13",
+  "date": "2026-12-15",
+  "prev_date": "2026-12-14",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,8 +11,8 @@
       "hot_types": [
         {
           "name": "",
-          "score": 212,
-          "new_count": 16,
+          "score": 220,
+          "new_count": 18,
           "dropped_count": 17,
           "read_count": 21,
           "active_days": 7
@@ -20,17 +20,22 @@
       ],
       "hot_themes": [
         {
+          "name": "种田",
+          "count": 9,
+          "category_count": 1
+        },
+        {
           "name": "系统",
           "count": 7,
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 5,
+          "name": "美食",
+          "count": 2,
           "category_count": 1
         },
         {
-          "name": "美食",
+          "name": "基建",
           "count": 2,
           "category_count": 1
         },
@@ -55,9 +60,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 427,
-          "new_count": 34,
-          "dropped_count": 34,
+          "score": 425,
+          "new_count": 33,
+          "dropped_count": 33,
           "read_count": 42,
           "active_days": 14
         }
@@ -70,7 +75,7 @@
         },
         {
           "name": "种田",
-          "count": 5,
+          "count": 9,
           "category_count": 1
         },
         {
@@ -79,8 +84,8 @@
           "category_count": 1
         },
         {
-          "name": "幼崽",
-          "count": 1,
+          "name": "基建",
+          "count": 2,
           "category_count": 1
         },
         {
@@ -104,9 +109,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 879,
-          "new_count": 65,
-          "dropped_count": 66,
+          "score": 901,
+          "new_count": 69,
+          "dropped_count": 69,
           "read_count": 90,
           "active_days": 30
         }
@@ -118,13 +123,13 @@
           "category_count": 1
         },
         {
-          "name": "幼崽",
-          "count": 8,
+          "name": "种田",
+          "count": 9,
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 5,
+          "name": "幼崽",
+          "count": 8,
           "category_count": 1
         },
         {
@@ -134,6 +139,11 @@
         },
         {
           "name": "美食",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "基建",
           "count": 2,
           "category_count": 1
         },
@@ -168,11 +178,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5228,
-          "new_count": 368,
-          "dropped_count": 369,
-          "read_count": 555,
-          "active_days": 186
+          "score": 5266,
+          "new_count": 372,
+          "dropped_count": 372,
+          "read_count": 558,
+          "active_days": 187
         }
       ],
       "hot_themes": [
@@ -202,6 +212,11 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 9,
+          "category_count": 1
+        },
+        {
           "name": "幼崽",
           "count": 8,
           "category_count": 1
@@ -209,11 +224,6 @@
         {
           "name": "修仙",
           "count": 8,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
-          "count": 5,
           "category_count": 1
         },
         {
@@ -233,6 +243,11 @@
         },
         {
           "name": "美食",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "基建",
           "count": 2,
           "category_count": 1
         },
