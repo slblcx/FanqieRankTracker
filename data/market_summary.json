@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "prev_date": "2026-12-15",
+  "date": "2026-12-17",
+  "prev_date": "2026-12-16",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 230,
-          "new_count": 20,
-          "dropped_count": 20,
+          "score": 234,
+          "new_count": 21,
+          "dropped_count": 21,
           "read_count": 20,
           "active_days": 7
         }
@@ -26,12 +26,7 @@
         },
         {
           "name": "种田",
-          "count": 7,
-          "category_count": 1
-        },
-        {
-          "name": "天灾",
-          "count": 2,
+          "count": 8,
           "category_count": 1
         },
         {
@@ -45,7 +40,7 @@
           "category_count": 1
         },
         {
-          "name": "异能",
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         }
@@ -60,9 +55,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 434,
-          "new_count": 35,
-          "dropped_count": 35,
+          "score": 444,
+          "new_count": 37,
+          "dropped_count": 37,
           "read_count": 41,
           "active_days": 14
         }
@@ -75,12 +70,7 @@
         },
         {
           "name": "种田",
-          "count": 7,
-          "category_count": 1
-        },
-        {
-          "name": "天灾",
-          "count": 2,
+          "count": 8,
           "category_count": 1
         },
         {
@@ -94,7 +84,7 @@
           "category_count": 1
         },
         {
-          "name": "异能",
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         }
@@ -109,9 +99,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 910,
-          "new_count": 71,
-          "dropped_count": 71,
+          "score": 926,
+          "new_count": 74,
+          "dropped_count": 74,
           "read_count": 89,
           "active_days": 30
         }
@@ -129,16 +119,11 @@
         },
         {
           "name": "种田",
-          "count": 7,
+          "count": 8,
           "category_count": 1
         },
         {
           "name": "穿书",
-          "count": 3,
-          "category_count": 1
-        },
-        {
-          "name": "天灾",
           "count": 2,
           "category_count": 1
         },
@@ -163,7 +148,7 @@
           "category_count": 1
         },
         {
-          "name": "异能",
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         }
@@ -178,11 +163,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5304,
-          "new_count": 376,
-          "dropped_count": 376,
-          "read_count": 560,
-          "active_days": 188
+          "score": 5342,
+          "new_count": 380,
+          "dropped_count": 380,
+          "read_count": 563,
+          "active_days": 189
         }
       ],
       "hot_themes": [
@@ -203,7 +188,7 @@
         },
         {
           "name": "天灾",
-          "count": 23,
+          "count": 22,
           "category_count": 1
         },
         {
@@ -217,13 +202,13 @@
           "category_count": 1
         },
         {
-          "name": "修仙",
+          "name": "种田",
           "count": 8,
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 7,
+          "name": "修仙",
+          "count": 8,
           "category_count": 1
         },
         {
@@ -248,11 +233,6 @@
         },
         {
           "name": "美食",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "异能",
           "count": 1,
           "category_count": 1
         }
