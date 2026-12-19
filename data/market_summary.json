@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "prev_date": "2026-12-17",
+  "date": "2026-12-19",
+  "prev_date": "2026-12-18",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 230,
-          "new_count": 20,
-          "dropped_count": 21,
+          "score": 214,
+          "new_count": 19,
+          "dropped_count": 18,
           "read_count": 20,
           "active_days": 7
         }
@@ -26,7 +26,7 @@
         },
         {
           "name": "种田",
-          "count": 7,
+          "count": 9,
           "category_count": 1
         },
         {
@@ -37,6 +37,11 @@
         {
           "name": "基建",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "反派",
+          "count": 1,
           "category_count": 1
         },
         {
@@ -55,9 +60,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 446,
-          "new_count": 37,
-          "dropped_count": 38,
+          "score": 442,
+          "new_count": 38,
+          "dropped_count": 37,
           "read_count": 41,
           "active_days": 14
         }
@@ -65,12 +70,12 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 16,
+          "count": 15,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 7,
+          "count": 9,
           "category_count": 1
         },
         {
@@ -81,6 +86,11 @@
         {
           "name": "基建",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "反派",
+          "count": 1,
           "category_count": 1
         },
         {
@@ -99,9 +109,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 922,
+          "score": 914,
           "new_count": 73,
-          "dropped_count": 74,
+          "dropped_count": 73,
           "read_count": 89,
           "active_days": 30
         }
@@ -114,7 +124,7 @@
         },
         {
           "name": "种田",
-          "count": 7,
+          "count": 9,
           "category_count": 1
         },
         {
@@ -138,11 +148,6 @@
           "category_count": 1
         },
         {
-          "name": "重生",
-          "count": 1,
-          "category_count": 1
-        },
-        {
           "name": "反派",
           "count": 1,
           "category_count": 1
@@ -163,17 +168,17 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5367,
-          "new_count": 381,
-          "dropped_count": 382,
-          "read_count": 566,
-          "active_days": 190
+          "score": 5388,
+          "new_count": 383,
+          "dropped_count": 383,
+          "read_count": 569,
+          "active_days": 191
         }
       ],
       "hot_themes": [
         {
           "name": "反派",
-          "count": 48,
+          "count": 49,
           "category_count": 1
         },
         {
@@ -197,6 +202,11 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 9,
+          "category_count": 1
+        },
+        {
           "name": "幼崽",
           "count": 8,
           "category_count": 1
@@ -204,11 +214,6 @@
         {
           "name": "修仙",
           "count": 8,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
-          "count": 7,
           "category_count": 1
         },
         {
