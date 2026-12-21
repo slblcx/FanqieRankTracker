@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "prev_date": "2026-12-19",
+  "date": "2026-12-21",
+  "prev_date": "2026-12-20",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,8 +11,8 @@
       "hot_types": [
         {
           "name": "",
-          "score": 200,
-          "new_count": 16,
+          "score": 204,
+          "new_count": 17,
           "dropped_count": 16,
           "read_count": 20,
           "active_days": 7
@@ -21,12 +21,22 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 13,
+          "count": 14,
           "category_count": 1
         },
         {
           "name": "种田",
           "count": 9,
+          "category_count": 1
+        },
+        {
+          "name": "青梅竹马",
+          "count": 4,
+          "category_count": 1
+        },
+        {
+          "name": "美食",
+          "count": 2,
           "category_count": 1
         },
         {
@@ -36,11 +46,6 @@
         },
         {
           "name": "反派",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "美食",
           "count": 1,
           "category_count": 1
         },
@@ -65,8 +70,8 @@
       "hot_types": [
         {
           "name": "",
-          "score": 418,
-          "new_count": 34,
+          "score": 416,
+          "new_count": 33,
           "dropped_count": 33,
           "read_count": 41,
           "active_days": 14
@@ -75,12 +80,22 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 13,
+          "count": 14,
           "category_count": 1
         },
         {
           "name": "种田",
           "count": 9,
+          "category_count": 1
+        },
+        {
+          "name": "青梅竹马",
+          "count": 4,
+          "category_count": 1
+        },
+        {
+          "name": "美食",
+          "count": 2,
           "category_count": 1
         },
         {
@@ -90,11 +105,6 @@
         },
         {
           "name": "反派",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "美食",
           "count": 1,
           "category_count": 1
         },
@@ -119,9 +129,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 908,
-          "new_count": 72,
-          "dropped_count": 72,
+          "score": 890,
+          "new_count": 69,
+          "dropped_count": 69,
           "read_count": 89,
           "active_days": 30
         }
@@ -129,7 +139,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 20,
+          "count": 21,
           "category_count": 1
         },
         {
@@ -143,7 +153,12 @@
           "category_count": 1
         },
         {
-          "name": "穿书",
+          "name": "青梅竹马",
+          "count": 4,
+          "category_count": 1
+        },
+        {
+          "name": "美食",
           "count": 2,
           "category_count": 1
         },
@@ -153,12 +168,12 @@
           "category_count": 1
         },
         {
-          "name": "反派",
+          "name": "穿书",
           "count": 1,
           "category_count": 1
         },
         {
-          "name": "美食",
+          "name": "反派",
           "count": 1,
           "category_count": 1
         },
@@ -183,11 +198,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5404,
-          "new_count": 383,
-          "dropped_count": 383,
-          "read_count": 572,
-          "active_days": 192
+          "score": 5432,
+          "new_count": 385,
+          "dropped_count": 385,
+          "read_count": 575,
+          "active_days": 193
         }
       ],
       "hot_themes": [
@@ -198,7 +213,7 @@
         },
         {
           "name": "系统",
-          "count": 36,
+          "count": 37,
           "category_count": 1
         },
         {
@@ -247,18 +262,18 @@
           "category_count": 1
         },
         {
-          "name": "基建",
-          "count": 2,
+          "name": "青梅竹马",
+          "count": 4,
           "category_count": 1
         },
         {
           "name": "美食",
-          "count": 1,
+          "count": 2,
           "category_count": 1
         },
         {
-          "name": "豪门",
-          "count": 1,
+          "name": "基建",
+          "count": 2,
           "category_count": 1
         }
       ]
