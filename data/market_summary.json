@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "prev_date": "2026-12-25",
+  "date": "2026-12-27",
+  "prev_date": "2026-12-26",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 176,
-          "new_count": 10,
-          "dropped_count": 10,
+          "score": 188,
+          "new_count": 12,
+          "dropped_count": 12,
           "read_count": 21,
           "active_days": 7
         }
@@ -21,17 +21,17 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 12,
+          "count": 11,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 6,
+          "count": 7,
           "category_count": 1
         },
         {
           "name": "青梅竹马",
-          "count": 5,
+          "count": 6,
           "category_count": 1
         },
         {
@@ -52,6 +52,16 @@
         {
           "name": "基建",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "空间",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "废土",
+          "count": 1,
           "category_count": 1
         }
       ]
@@ -65,8 +75,8 @@
       "hot_types": [
         {
           "name": "",
-          "score": 390,
-          "new_count": 29,
+          "score": 388,
+          "new_count": 28,
           "dropped_count": 28,
           "read_count": 41,
           "active_days": 14
@@ -75,17 +85,17 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 17,
+          "count": 16,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 6,
+          "count": 7,
           "category_count": 1
         },
         {
           "name": "青梅竹马",
-          "count": 5,
+          "count": 6,
           "category_count": 1
         },
         {
@@ -106,6 +116,16 @@
         {
           "name": "基建",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "空间",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "废土",
+          "count": 1,
           "category_count": 1
         }
       ]
@@ -119,9 +139,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 884,
-          "new_count": 68,
-          "dropped_count": 68,
+          "score": 890,
+          "new_count": 69,
+          "dropped_count": 69,
           "read_count": 89,
           "active_days": 30
         }
@@ -129,21 +149,21 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 24,
+          "count": 23,
           "category_count": 1
         },
         {
           "name": "种田",
+          "count": 7,
+          "category_count": 1
+        },
+        {
+          "name": "青梅竹马",
           "count": 6,
           "category_count": 1
         },
         {
           "name": "幼崽",
-          "count": 5,
-          "category_count": 1
-        },
-        {
-          "name": "青梅竹马",
           "count": 5,
           "category_count": 1
         },
@@ -166,6 +186,16 @@
           "name": "基建",
           "count": 2,
           "category_count": 1
+        },
+        {
+          "name": "空间",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "废土",
+          "count": 1,
+          "category_count": 1
         }
       ]
     },
@@ -178,11 +208,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5563,
-          "new_count": 393,
-          "dropped_count": 393,
-          "read_count": 590,
-          "active_days": 198
+          "score": 5592,
+          "new_count": 395,
+          "dropped_count": 395,
+          "read_count": 593,
+          "active_days": 199
         }
       ],
       "hot_themes": [
@@ -193,7 +223,7 @@
         },
         {
           "name": "系统",
-          "count": 40,
+          "count": 39,
           "category_count": 1
         },
         {
@@ -223,17 +253,17 @@
         },
         {
           "name": "种田",
-          "count": 6,
+          "count": 7,
           "category_count": 1
         },
         {
           "name": "青梅竹马",
-          "count": 5,
+          "count": 6,
           "category_count": 1
         },
         {
           "name": "空间",
-          "count": 4,
+          "count": 5,
           "category_count": 1
         },
         {
