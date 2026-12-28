@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "prev_date": "2026-12-26",
+  "date": "2026-12-28",
+  "prev_date": "2026-12-27",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 188,
-          "new_count": 12,
-          "dropped_count": 12,
+          "score": 182,
+          "new_count": 11,
+          "dropped_count": 11,
           "read_count": 21,
           "active_days": 7
         }
@@ -26,12 +26,17 @@
         },
         {
           "name": "种田",
-          "count": 7,
+          "count": 5,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
+          "count": 3,
           "category_count": 1
         },
         {
           "name": "青梅竹马",
-          "count": 6,
+          "count": 3,
           "category_count": 1
         },
         {
@@ -45,22 +50,12 @@
           "category_count": 1
         },
         {
-          "name": "天灾",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "基建",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "空间",
+          "name": "废土",
           "count": 1,
           "category_count": 1
         },
         {
-          "name": "废土",
+          "name": "基建",
           "count": 1,
           "category_count": 1
         }
@@ -75,9 +70,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 388,
+          "score": 386,
           "new_count": 28,
-          "dropped_count": 28,
+          "dropped_count": 27,
           "read_count": 41,
           "active_days": 14
         }
@@ -89,13 +84,18 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 7,
+          "name": "青梅竹马",
+          "count": 6,
           "category_count": 1
         },
         {
-          "name": "青梅竹马",
-          "count": 6,
+          "name": "种田",
+          "count": 5,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
+          "count": 3,
           "category_count": 1
         },
         {
@@ -109,22 +109,12 @@
           "category_count": 1
         },
         {
-          "name": "天灾",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "基建",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "空间",
+          "name": "废土",
           "count": 1,
           "category_count": 1
         },
         {
-          "name": "废土",
+          "name": "基建",
           "count": 1,
           "category_count": 1
         }
@@ -139,9 +129,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 890,
-          "new_count": 69,
-          "dropped_count": 69,
+          "score": 878,
+          "new_count": 67,
+          "dropped_count": 67,
           "read_count": 89,
           "active_days": 30
         }
@@ -150,11 +140,6 @@
         {
           "name": "系统",
           "count": 23,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
-          "count": 7,
           "category_count": 1
         },
         {
@@ -168,6 +153,16 @@
           "category_count": 1
         },
         {
+          "name": "种田",
+          "count": 5,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
+          "count": 3,
+          "category_count": 1
+        },
+        {
           "name": "反派",
           "count": 2,
           "category_count": 1
@@ -178,22 +173,12 @@
           "category_count": 1
         },
         {
-          "name": "天灾",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "基建",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "空间",
+          "name": "废土",
           "count": 1,
           "category_count": 1
         },
         {
-          "name": "废土",
+          "name": "基建",
           "count": 1,
           "category_count": 1
         }
@@ -208,11 +193,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5592,
-          "new_count": 395,
-          "dropped_count": 395,
-          "read_count": 593,
-          "active_days": 199
+          "score": 5614,
+          "new_count": 396,
+          "dropped_count": 396,
+          "read_count": 596,
+          "active_days": 200
         }
       ],
       "hot_themes": [
@@ -227,12 +212,12 @@
           "category_count": 1
         },
         {
-          "name": "穿书",
-          "count": 23,
+          "name": "天灾",
+          "count": 24,
           "category_count": 1
         },
         {
-          "name": "天灾",
+          "name": "穿书",
           "count": 23,
           "category_count": 1
         },
@@ -252,18 +237,18 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 7,
-          "category_count": 1
-        },
-        {
           "name": "青梅竹马",
           "count": 6,
           "category_count": 1
         },
         {
-          "name": "空间",
+          "name": "种田",
           "count": 5,
+          "category_count": 1
+        },
+        {
+          "name": "空间",
+          "count": 4,
           "category_count": 1
         },
         {
@@ -282,8 +267,8 @@
           "category_count": 1
         },
         {
-          "name": "基建",
-          "count": 2,
+          "name": "废土",
+          "count": 1,
           "category_count": 1
         }
       ]
