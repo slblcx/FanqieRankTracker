@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "prev_date": "2026-12-27",
+  "date": "2026-12-29",
+  "prev_date": "2026-12-28",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -21,7 +21,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 11,
+          "count": 12,
           "category_count": 1
         },
         {
@@ -30,23 +30,28 @@
           "category_count": 1
         },
         {
-          "name": "天灾",
-          "count": 3,
-          "category_count": 1
-        },
-        {
-          "name": "青梅竹马",
-          "count": 3,
-          "category_count": 1
-        },
-        {
           "name": "反派",
-          "count": 2,
+          "count": 3,
           "category_count": 1
         },
         {
           "name": "美食",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "青梅竹马",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "空间",
+          "count": 1,
           "category_count": 1
         },
         {
@@ -70,9 +75,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 386,
-          "new_count": 28,
-          "dropped_count": 27,
+          "score": 370,
+          "new_count": 25,
+          "dropped_count": 25,
           "read_count": 41,
           "active_days": 14
         }
@@ -94,18 +99,23 @@
           "category_count": 1
         },
         {
-          "name": "天灾",
-          "count": 3,
-          "category_count": 1
-        },
-        {
           "name": "反派",
-          "count": 2,
+          "count": 3,
           "category_count": 1
         },
         {
           "name": "美食",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "空间",
+          "count": 1,
           "category_count": 1
         },
         {
@@ -129,9 +139,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 878,
-          "new_count": 67,
-          "dropped_count": 67,
+          "score": 872,
+          "new_count": 66,
+          "dropped_count": 66,
           "read_count": 89,
           "active_days": 30
         }
@@ -139,7 +149,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 23,
+          "count": 24,
           "category_count": 1
         },
         {
@@ -148,28 +158,33 @@
           "category_count": 1
         },
         {
-          "name": "幼崽",
-          "count": 5,
-          "category_count": 1
-        },
-        {
           "name": "种田",
           "count": 5,
           "category_count": 1
         },
         {
-          "name": "天灾",
-          "count": 3,
+          "name": "幼崽",
+          "count": 4,
           "category_count": 1
         },
         {
           "name": "反派",
-          "count": 2,
+          "count": 3,
           "category_count": 1
         },
         {
           "name": "美食",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "空间",
+          "count": 1,
           "category_count": 1
         },
         {
@@ -193,31 +208,31 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5614,
-          "new_count": 396,
-          "dropped_count": 396,
-          "read_count": 596,
-          "active_days": 200
+          "score": 5636,
+          "new_count": 397,
+          "dropped_count": 397,
+          "read_count": 599,
+          "active_days": 201
         }
       ],
       "hot_themes": [
         {
           "name": "反派",
-          "count": 50,
+          "count": 51,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 39,
-          "category_count": 1
-        },
-        {
-          "name": "天灾",
-          "count": 24,
+          "count": 40,
           "category_count": 1
         },
         {
           "name": "穿书",
+          "count": 23,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
           "count": 23,
           "category_count": 1
         },
@@ -242,13 +257,13 @@
           "category_count": 1
         },
         {
-          "name": "种田",
+          "name": "空间",
           "count": 5,
           "category_count": 1
         },
         {
-          "name": "空间",
-          "count": 4,
+          "name": "种田",
+          "count": 5,
           "category_count": 1
         },
         {
