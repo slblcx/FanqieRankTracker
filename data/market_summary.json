@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "prev_date": "2026-12-29",
+  "date": "2026-12-31",
+  "prev_date": "2026-12-30",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 170,
-          "new_count": 9,
-          "dropped_count": 9,
+          "score": 164,
+          "new_count": 8,
+          "dropped_count": 8,
           "read_count": 21,
           "active_days": 7
         }
@@ -21,7 +21,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 13,
+          "count": 12,
           "category_count": 1
         },
         {
@@ -31,7 +31,7 @@
         },
         {
           "name": "反派",
-          "count": 3,
+          "count": 2,
           "category_count": 1
         },
         {
@@ -75,9 +75,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 349,
-          "new_count": 21,
-          "dropped_count": 21,
+          "score": 333,
+          "new_count": 18,
+          "dropped_count": 18,
           "read_count": 42,
           "active_days": 14
         }
@@ -85,7 +85,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 14,
+          "count": 12,
           "category_count": 1
         },
         {
@@ -100,7 +100,7 @@
         },
         {
           "name": "反派",
-          "count": 3,
+          "count": 2,
           "category_count": 1
         },
         {
@@ -139,9 +139,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 852,
-          "new_count": 63,
-          "dropped_count": 62,
+          "score": 834,
+          "new_count": 59,
+          "dropped_count": 59,
           "read_count": 89,
           "active_days": 30
         }
@@ -149,7 +149,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 25,
+          "count": 24,
           "category_count": 1
         },
         {
@@ -164,7 +164,7 @@
         },
         {
           "name": "反派",
-          "count": 3,
+          "count": 2,
           "category_count": 1
         },
         {
@@ -174,11 +174,6 @@
         },
         {
           "name": "空间",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "幼崽",
           "count": 1,
           "category_count": 1
         },
@@ -208,22 +203,22 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5653,
-          "new_count": 397,
-          "dropped_count": 397,
-          "read_count": 602,
-          "active_days": 202
+          "score": 5676,
+          "new_count": 398,
+          "dropped_count": 398,
+          "read_count": 605,
+          "active_days": 203
         }
       ],
       "hot_themes": [
         {
           "name": "反派",
-          "count": 51,
+          "count": 50,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 41,
+          "count": 40,
           "category_count": 1
         },
         {
