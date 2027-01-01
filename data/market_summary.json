@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "prev_date": "2026-12-30",
+  "date": "2027-01-01",
+  "prev_date": "2026-12-31",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,9 +11,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 164,
-          "new_count": 8,
-          "dropped_count": 8,
+          "score": 158,
+          "new_count": 7,
+          "dropped_count": 7,
           "read_count": 21,
           "active_days": 7
         }
@@ -75,9 +75,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 333,
-          "new_count": 18,
-          "dropped_count": 18,
+          "score": 325,
+          "new_count": 17,
+          "dropped_count": 16,
           "read_count": 42,
           "active_days": 14
         }
@@ -139,9 +139,9 @@
       "hot_types": [
         {
           "name": "",
-          "score": 834,
-          "new_count": 59,
-          "dropped_count": 59,
+          "score": 822,
+          "new_count": 57,
+          "dropped_count": 57,
           "read_count": 89,
           "active_days": 30
         }
@@ -149,7 +149,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 24,
+          "count": 21,
           "category_count": 1
         },
         {
@@ -203,11 +203,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 5676,
+          "score": 5692,
           "new_count": 398,
           "dropped_count": 398,
-          "read_count": 605,
-          "active_days": 203
+          "read_count": 608,
+          "active_days": 204
         }
       ],
       "hot_themes": [
